@@ -1,0 +1,10 @@
+=== P5.1 Volumen total ===
+V = 155.8/1000 m * 232000000 m2 = 36,145,600.00 m3 = 36.1456 Mm3 = 14,458.24 piscinas
+
+=== P5.2 Lluvia del 23 y 24 de junio ===
+estimado : P(48)=82.91 -> 23 jun = 82.91-54.6 = 28.3100 mm ; 24 jun = 114.8-82.91 = 31.8900 mm
+real     : P(48)=82.4 -> 23 jun = 82.4-54.6 = 27.8000 mm ; 24 jun = 114.8-82.4 = 32.4000 mm
+Cambio 23 jun: +0.5100 mm ; cambio 24 jun: -0.5100 mm
+
+=== P5.3 Comprobacion numerica: integral de i(t) = P(96)-P(0) ===
+Suma de i*dt (intervalos disponibles, sin t=48 en la lista) = 155.8000 mm ; P(96)-P(0) = 155.8000 mm

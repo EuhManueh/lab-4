@@ -1,0 +1,22 @@
+=== P1.1 Tabla de diferencias divididas (orden 0 a 4) ===
+x= 39     74.4000                                                
+x= 42     77.1000      0.9000                                    
+x= 45     78.4000      0.4333     -0.0778                        
+x= 51     90.6000      2.0333      0.1778      0.0213            
+x= 54     96.8000      2.0667      0.0037     -0.0145     -0.0024
+Progresiva (diagonal superior): [74.4, 0.9, -0.0778, 0.0213, -0.0024]
+Regresiva  (diagonal inferior): [96.8, 2.0667, 0.0037, -0.0145, -0.0024]
+
+=== P1.2 ===
+|48-x0| = 9  |48-x4| = 6
+N_progresiva(48) = 82.9100 mm ; N_regresiva(48) = 82.9100 mm
+
+=== P1.3 Error estimado con nodo t=57 ===
+f[x0..x5] = 0.00017147
+prod (t-xi) i=0..4 = 2916.0
+Error estimado = 0.5000 mm
+N5(48) con el nodo extra = 83.4100 mm
+
+=== P1.4 ===
+Error real (real - estimado) = -0.5100 mm ; absoluto = 0.5100 mm ; relativo = 0.6189 %
+Error estimado (P - N)~ = 0.5000 mm

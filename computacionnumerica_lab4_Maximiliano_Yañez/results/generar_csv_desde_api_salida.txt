@@ -1,0 +1,3 @@
+Lluvia: puntos de data/lluvia_talca.csv: 34 | que difieren de la API: []
+Caudal: puntos: 31 | que difieren de la API: []
+P(48) segun la API (dato de respaldo) = 82.4 mm

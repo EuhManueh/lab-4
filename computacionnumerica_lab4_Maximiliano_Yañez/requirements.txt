@@ -1,0 +1,3 @@
+# Los scripts p1..p5 usan solo la biblioteca estandar de Python (3.10+).
+# NumPy se usa unicamente en src/verificacion_numpy.py para contrastar resultados.
+numpy>=1.24
